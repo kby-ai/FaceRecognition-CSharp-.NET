@@ -10,12 +10,12 @@ This repository demonstrates face recognition in C# and .NET using the KBY-AI Se
 
 ## Resources
 
-- **Online demo:** [web.kby-ai.com](https://web.kby-ai.com)
-- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com)
-- **Docker Hub:** [kbyai/face-recognition](https://hub.docker.com/r/kbyai/face-recognition)
-- **Hugging Face:** [KBY-AI on Hugging Face](https://huggingface.co/kby-ai)
-- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
-- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
+- 🆔 **ID Document Liveness Detection (Linux):** [Try Here](https://web.kby-ai.com)   <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
+- 🤗 **Hugging Face:** [Visit Here](https://huggingface.co/kby-ai)  
+- 📚 **Products & Resources:** [Browse Here](https://github.com/kby-ai/Product)  
+- 🛟 **Help Center:** [Read Here](https://docs.kby-ai.com)  
+- 💼 **KYC Verification Demo (Android):** [Check It Out](https://github.com/kby-ai/KYC-Verification-Demo-Android)  
+- 🙋‍♀️ **Docker Hub:** [Explore Here](https://hub.docker.com/r/kbyai/face-recognition)  
 
 ## NIST FRTE Evaluation
 
@@ -66,14 +66,14 @@ This SDK requires a license for each machine it runs on.
 - Copy the `license.txt` file to the `bin/x64/Debug` folder, as shown below:
 ![C# face recognition example](https://github.com/user-attachments/assets/f3573d88-12c2-4d1f-8fcb-1d202be7e132)
 
-## Contact
+## 📞 Contact Us
 
 For licensing, integration support, or custom development, contact the KBY-AI team:
 
-- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
-- **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
-- **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
-- **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
+🧙 **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)</br>
+🧙 **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)</br>
+🧙 **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
+🧙 **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
 
 ## About SDK
 
